@@ -27,6 +27,9 @@ Method: per-donor analysis of the public Grants Data Portal donations dump (`dat
 - An active peer-to-peer fundraiser on a mainstream platform averaged about 7 donors, 4 of them new to the organization ([GoFundMe Pro / Classy, 2016](https://proinfo.gofundme.com/rs/673-DCU-558/images/2016-12_p2p-phases.pdf)).
 - Post-donation sharing adds little on its own: about 20% of donors share, and each share brought about $13 ([2018 data](https://nonprofithub.org/crowdrise-data-report/)). At today's typical gift size that is roughly 0.03 extra donors per donor (inference).
 
+- Card giving is not the bottleneck for mainstream audiences. Across 45 sampled [Open Collective](https://opencollective.com) collectives (public API, 55,752 transactions in the last 12 months), the median share of individual backers paying by card was 77%, and 95% for community and cause collectives. Large card crowds are rare there too: of about 2,770 collectives active in 2026, the median has 11 contributors all-time and only 10 had 400 or more card backers in the past year (computed 2026-11-30).
+- Audiences do follow a recipient to a new checkout when the recipient asks. One project that moved from another tipping platform to Open Collective in April 2026 rebuilt about 1,770 contributors in eight months, and a museum-rescue campaign started in September 2026 reached about 1,140 contributors in ten weeks, 98% by card (computed 2026-11-30).
+
 ## What this means for love.fund (proposed)
 
 1. **Pick recipients by measured audience, not by category.** Plan for 1–3 anchor recipients or co-promoting partners with an owned list, app or newsletter, and treat the rest as long tail.
