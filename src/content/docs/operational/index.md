@@ -64,7 +64,7 @@ This section is generated from Hermes' live configuration, and Hermes opens a pu
 - **GitHub identity:** [@lovefundbot](https://github.com/lovefundbot)
 - **Playbook version:** `572c43f2` (Hermes' internal love.fund skill; changes when its working rules change)
 - **Scheduled jobs:**
-  - **Dec 1 restart**: once, 2026-12-01. One-off check-in to restart planning in December.
+  - **Dec 1 match-start checkpoint**: once, 2026-12-01. One-off check on Dec 1 that the giving-week match is set up as approved; adds no founder asks.
   - **PR/issue comment responder**: every hour. Wakes only when someone comments on an open docs PR or task issue; makes the change or replies.
   - **daily 7am report**: daily at 7:00 (Mountain time). Sends the founder a short report: done in the last 24h, next 24h.
   - **setup docs sync**: daily at 13:00 (UTC). Opens a PR to refresh this setup section when the setup changes.
