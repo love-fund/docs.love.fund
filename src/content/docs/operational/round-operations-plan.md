@@ -56,7 +56,7 @@ We won't buy the number with matching money alone. A $95k pool with $8k of gifts
 ## Rules this plan never breaks
 
 1. **Distribution before spend.** No spend or launch ask until distribution is backed by evidence: confirmed commitments or measured results.
-2. **love.fund never holds funds.** Donors give from their own wallet or card straight to a 501(c)(3) giving platform (Endaoment). The match goes from the funder's own account to the same destinations. Agents never hold keys or sign transfers.
+2. **love.fund never holds funds.** Donors give only from their own wallet, which they can fund by card through a licensed onramp, straight to each nonprofit's own wallet. There is no card checkout on love.fund. The match goes from the funder's own account to the same wallets. Agents never hold keys or sign transfers.
 3. **No consent, no listing.** No nonprofit appears next to a give, match or "unlock" button without a signed written authorization from an authorized officer. This applies to test pages now, not only at launch.
 4. **AI outreach only as a disclosed assistant.** Outreach is done by "Mira", whose signature always says she is an AI assistant, and only within a campaign the founder approved (recipients and text). Mira never says a nonprofit "is participating" before it signed.
 5. **No advertised match before it exists**: a passed governance vote or signed co-match letters, with funds earmarked.
@@ -70,12 +70,12 @@ Each gate has a go condition and a response decided in advance, so no one improv
 | Gate | Date (latest) | Go condition | If missed |
 | --- | --- | --- | --- |
 | **G0** Window, consent gate, recruiting approved | Dec 15 (late yes until Jan 5) | Round fixed for Feb 14 – Mar 7; December stays a test; test pages stop showing give buttons for nonprofits that haven't signed; the recruiting campaign to ~60 local nonprofits is approved | No recruiting by Jan 5 → re-scope the public target to ≤ $50k. Consent gate not live by Dec 15 → take the test site private |
-| **G1** Legal footing | Counsel route Dec 18; memo Jan 15 | Counsel engaged; operating entity route chosen; Endaoment asked about receipts, payout timing and a match letter | No counsel by Jan 5 → no real money in February; slip or run a pledge-only round |
+| **G1** Legal footing | Counsel route Dec 18; memo Jan 15 | Counsel engaged; operating entity route chosen; onramp approval requested | No counsel by Jan 5 → no real money in February; slip or run a pledge-only round |
 | **G2a** Matching money posted | Dec 22 ideal, Jan 5 latest | Governance proposal posted: a matching allocation of ≥ $75k, **released only if ≥ 20 nonprofits sign by Jan 31**, conflict of interest disclosed, an independent approver named | No post by Jan 5 → public target ≤ $50k |
 | **G2b** Matching money committed | Vote closes ~Jan 24 | ≥ $80k committed in writing, proof of funds, payout path tested | $50–80k → needs 30–40 signed nonprofits; < $50k → no public "$100k" claim, advertise "up to" the committed amount |
 | **G2c** Rules frozen, legal memo | Jan 15 | Rules and success thresholds frozen and hashed; counsel memo on disclosures and multi-state registration | Memo late → launch holds only if it lands by Feb 1 |
 | **G3a** Roster and rally measured | Feb 1 (roster); Feb 13 (rally) | Goal 30 signed nonprofits, floor 20; ≥ 20 signed nonprofits with every eligibility check green; a pre-launch "early supporter" week shows ≥ 1.5 donors per nonprofit | < 20 signed or weak early rally → don't announce $100k; run the round with an honest target |
-| **G3b** Legal, rail and app ready | Feb 1 | All launch-blocking app issues closed; a small real-money test passed (the gift lands, the receipt arrives, it's attributed); payment path chosen; entity exists; policies live; sanctions screening on | Wallet path not ready → Endaoment checkout for everyone; neither ready → slip |
+| **G3b** Legal, rail and app ready | Feb 1 | All launch-blocking app issues closed; a small real-money test passed (the gift lands in the nonprofit's own wallet, the acknowledgment arrives, it's attributed); onramp approved; every signed nonprofit's receiving wallet claimed and approved by two admins; entity exists; policies live; sanctions screening on | Not ready → slip (there is no card fallback) |
 | **G3** Launch | Feb 11 | Readiness checklist green or waived in writing | Any hard gate red → no launch |
 | **G4-mid** Day-7 check | Feb 20 | ≥ 150 donors and ≥ $10k donated | Use reserved levers (curators, press, a second nudge); ads only with measured numbers and a separate spend approval |
 | **G4** Close and pay | Close Mar 7; preliminary results Mar 11; appeals to Mar 18; final Mar 19; **match sent by Apr 6** | Two independent QF calculations agree to the cent; flagged donors reviewed by two people; payout file signed off | Payout late → public note with the new date |
@@ -85,7 +85,7 @@ Each gate has a go condition and a response decided in advance, so no one improv
 
 1. **Signed nonprofits** and their combined list size. Path: 8 conditional yeses by Jan 5; 8 signed by Jan 12, 15 by Jan 25, 20 by Feb 1.
 2. **Committed matching money** in writing, by source; governance post and vote status.
-3. **Legal and rail readiness**: counsel, entity, Endaoment reply, onramp approval.
+3. **Legal and rail readiness**: counsel, entity, onramp approval, receiving wallets claimed.
 4. **Launch-blocking app issues open** (target 0 by Jan 26).
 5. **Curators recruited** and press interest.
 6. From Feb 7: early-supporter donors per nonprofit. From Feb 14: donors and donations per day against the base path.
@@ -100,36 +100,31 @@ Nothing ships past its gate without these. Owners: Kevin (founder), counsel, and
 | H1 | **Consent-gate every listing.** No give, match or "unlock" UI for nonprofits that haven't signed; the live round lists only nonprofits whose authorized officer signed a participation agreement (signer, title, date, scope incl. name and logo; revocable) | In the pilot state, using a charity's name in a solicitation without its written authorization is charitable fraud, whether or not any money is received. California's platform law (AB 488) also requires consent or a "has not consented" disclosure [F] | Test pages Dec 15; live roster Feb 1 |
 | H2 | **Operating entity** that can register, sign partner terms and carry the policies | Every registration and contract needs a legal person; an unincorporated DAO may be treated as a general partnership [F] | Route Dec 18; exists by Feb 1 |
 | H3 | **Counsel sign-off** on the consent form, disclosures, deductibility wording, match copy, the money-transmission line, paid-solicitor status, multi-state registration and a single-gift cap | A prepared list of 20 questions | Jan 15 |
-| H4 | **Endaoment partner integration for receipts**: donor identity passed with each gift so Endaoment can issue a tax receipt; payout timing; who absorbs the 1.5% fee; a match grant letter | A bare onchain gift gets no usable receipt; donor-advised-fund receipts need specific wording [F] | Contact by Dec 18; confirmed by Feb 1 |
-| H5 | **Sanctions**: block giving from comprehensively sanctioned jurisdictions; screen donor wallets and funder accounts; recipient addresses only from Endaoment's registry; a one-page sanctions policy | OFAC liability is strict, including for non-custodial wallet services [F] | Feb 1 |
-| H6 | **Policies live**: terms, privacy (onchain gifts are public and permanent), round rules, refunds, contact, fee and deductibility disclosures at checkout, AI-operations disclosure | Consumer and charitable-platform disclosure rules [F] | Draft Jan 15; live Feb 1 |
+| H4 | **Gift acknowledgments from each nonprofit**: gifts go directly to the nonprofit, so the nonprofit acknowledges them (amount, date, "no goods or services" wording); donor contact details shared only with consent | A bare onchain gift has no acknowledgment; larger gifts need a written one [F] | Built by Feb 1 |
+| H5 | **Sanctions**: block giving from comprehensively sanctioned jurisdictions; screen donor wallets and funder accounts; recipient addresses only through the nonprofit's own claim plus two-admin approval, with a 72-hour hold on any change; a one-page sanctions policy | OFAC liability is strict, including for non-custodial wallet services [F] | Feb 1 |
+| H6 | **Policies live**: terms, privacy (onchain gifts are public and permanent), round rules, refunds (onchain gifts are irreversible; love.fund can't refund), contact, fee and deductibility disclosures at checkout, AI-operations disclosure | Consumer and charitable-platform disclosure rules [F] | Draft Jan 15; live Feb 1 |
 | H7 | **California and Hawaii platform registration**, or a counsel-approved geo-gate until registered | Both require registration before soliciting their residents [F] | Jan 15 |
 | H8 | **Governance vote before advertising any match**; conflict disclosed; independent approver for the payout | Gitcoin governance process; love.fund's conflict-of-interest rule | Jan 24 |
 | H9 | **Anti-spam compliance for outreach**: truthful sender, postal address, one-click opt-out honored within 10 business days | CAN-SPAM has no business-to-business exception [F] | Before the first send |
-| H10 | **Recipient checks**: IRS status, public charity (not a private foundation), Endaoment compliance, state charity registration, sanctions name check, located in Node Zero | Only nonprofits that can lawfully receive funds | Feb 1 |
-| H11 | **Architecture lock**: no server-side signing over donor wallets, no love.fund-controlled payout contract, love.fund never sells stablecoins; an automated test fails the build if a server signer is configured | Money-transmission rules turn on control over funds [F] | Feb 1 |
+| H10 | **Recipient checks**: IRS status, public charity (not a private foundation), state charity registration, sanctions name check, located in Node Zero | Only nonprofits that can lawfully receive funds | Feb 1 |
+| H11 | **Architecture lock**: no server-side signing over donor wallets, no love.fund-controlled payout contract, love.fund never sells stablecoins; no card processor in the app; an automated test fails the build if a server signer is configured | Money-transmission rules turn on control over funds [F] | Feb 1 |
 | H12 | **No donor benefits, tokens or "invest" language** | Charitable deduction and platform rules [F] | Launch |
 
-## Payment rails: closing the Endaoment Org-contract gap
+## Payment path: wallet-only, straight to each nonprofit
 
-**Finding [F]:** in a sample of the app's core nonprofits, all were on Endaoment and compliant, but **none had an Endaoment Org contract deployed on Base**. Gifts on the wallet path go to those contracts, so this looked like a blocker.
+**Decided (December 2026):** love.fund does not custody funds. The card checkout is removed. Gifts go **peer-to-peer from the donor's wallet to each participating nonprofit's own wallet**, which only the nonprofit controls. An earlier design routed gifts through Endaoment Org contracts or an Endaoment checkout per nonprofit. That design is dropped as the default; the Org-contract option stays in the code, switched off.
 
-**What we checked (read-only, nothing sent) [D]:**
-- **Anyone can deploy an Org contract.** Endaoment's `OrgFundFactory.deployOrg` on Base (`0x10fD9348136dCea154F752fe0B6dB45Fc298A589`, [Endaoment docs](https://docs.endaoment.org/developers/contracts/entity-deployment)) gas-estimates successfully from an arbitrary address. Addresses are deterministic per EIN, so the app can show them before deployment.
-- **It costs about $0.004–$0.05 per nonprofit** (~238k gas on Base at early-December gas and ETH prices), so under $3 for dozens. Cost isn't the constraint; approval and sequencing are.
-- The wallet path being built adds the deploy step to the donor's own batched transaction when needed, so **no one has to pre-deploy**.
-- Endaoment's policy says recipients **don't need to claim their page** to receive funds ([policies](https://docs.endaoment.org/governance/documentation/policies-and-procedures)). Our consent rule (H1) is separate and still applies.
-- **Still unverified:** whether a freshly deployed Org is active without Endaoment's action, and whether an onchain gift gets a receipt without the partner integration (our legal review says it doesn't).
+| | **The one path** |
+|---|---|
+| Donor flow | Tap Give → sign in with email (Apple/Google optional) → a wallet only the donor controls is created → if short, add funds by card or Apple Pay through Coinbase Onramp into that wallet → one donor-signed transaction sends USDC to each chosen nonprofit's wallet (gas covered) |
+| Nonprofit wallet | After the nonprofit signs consent, it gets a one-time link. Its authorized person signs in, and a wallet only they control is created. The address waits as **pending** until **two different admins** approve it, after confirming it by phone. Every step is logged. Any change goes back to pending with a **72-hour hold** and an alert, and gifts keep going to the old address until then. |
+| Acknowledgment | From the nonprofit, which is the recipient. The flow is still being built. |
+| Attribution | Exact (onchain). Each gift is checked on the blockchain before it's shown, and a scheduled job reconciles on-chain inflows against the records. |
+| Counting toward the match | Every gift reaches the nonprofit. Only **verified people** count toward the match. Verification means at least one method the round accepts: Human Passport, a Coinbase Verified account, a completed Coinbase Onramp purchase, or Techne sign-in. Wallets sharing a credential count as one person. |
+| Friction | Onramp identity checks and limits. Donors who already hold USDC skip that step. |
+| Match payout | Funder → the same nonprofit wallets, frozen at close |
 
-| | **Path A: donor wallet → Org contract** | **Path B: Endaoment checkout per nonprofit** |
-| --- | --- | --- |
-| Donor flow | Sign in → buy USDC by card through a licensed onramp into the donor's own wallet → one donor-signed batch to each chosen nonprofit's Org contract | One Endaoment hosted checkout per nonprofit (card, no account) |
-| Receipt | Only with the Endaoment partner integration (H4) | Endaoment emails it [F] |
-| Attribution | Exact (onchain) | Matched from Endaoment's public gift feed by time and amount |
-| Friction | Onramp identity checks and limits | One checkout per nonprofit |
-| Match payout | Funder → the same Org addresses | Funder → Org addresses, or grants from the funder's donor-advised fund |
-
-**Proposed decision (Jan 27):** build both. Launch on Path A **only if**, by Jan 26, Endaoment has confirmed partner receipts in writing, the onramp is approved, counsel has cleared the crypto disclosures, the real-money test passed and all launch blockers are closed. **Otherwise everyone uses Path B in round 1.**
+**Still open:** onramp approval; the nonprofit acknowledgment flow; how nonprofits convert USDC to dollars, which must stay out of love.fund's hands; which verification methods count in round 1. A sign-in-only method costs a faker almost nothing, so it shouldn't count on its own for real money. Counsel also needs to review admins approving recipient addresses.
 
 ## Who does what
 
@@ -141,7 +136,8 @@ Nothing ships past its gate without these. Owners: Kevin (founder), counsel, and
 | **Second human** (to be named) | Co-signs donor or recipient exclusions and the payout file; independent approver where the founder is conflicted. An AI can't be the independent reviewer |
 | **Counsel** (to be engaged) | Legal determinations |
 | **Funders' signers** | Sign the match transfers; agents only prepare unsigned batches |
-| **Endaoment** and the onramp | Their own compliance, receipts and payouts |
+| **The onramp (Coinbase) and the wallet provider (Privy)** | Their own compliance and identity checks |
+| **Nonprofits' authorized people** | Connect and control their organization's receiving wallet |
 | **Nonprofits** | Consent, their own profile text, rallying their supporters |
 
 ### Oversight (RACI)
@@ -188,12 +184,12 @@ The blockers:
 
 1. Gifts are recorded only when the donor's browser returns.
 2. Fake identities are cheap: a few dollars of $1 gifts can capture a meaningful share of the match.
-3. Refunds and failed payments still count toward matching.
+3. Refunds and failed payments still count toward matching. *(No longer applies: wallet gifts are irreversible and recorded only from successful transactions.)*
 4. Checkout doesn't say who legally receives the money.
 5. There are no legal pages or disclosures.
 6. Nonprofits are listed without consent, and applications aren't verified.
 7. The round doesn't open, close or freeze by itself.
-8. Card-testing exposure.
+8. Card-testing exposure. *(No longer applies: there is no card form.)*
 9. A shared admin password with no audit log.
 10. Test data and untrue claims remain, e.g. "every gift gets matched" (a nonprofit with one supporter gets $0 under QF).
 
@@ -207,11 +203,11 @@ Each has a mitigation built into the plan, a trigger we watch, and a response de
 | 2 | **Nonprofits say no** (< 20 sign) | ~60 asks ranked by measured pull; conditional yes first, agreement later; one follow-up only; a second wave | < 8 conditional yeses by Jan 5; < 15 signed by Jan 25 | Re-scope the target; second wave and signing to Feb 5; < 20 → "up to" the pool |
 | 3 | **Signed nonprofits don't rally** | Explicit commitment (≥ 2 list emails + posts), ready-made rally kit, per-nonprofit links, "your supporters unlocked $X" updates, early-supporter week | < 1.5 early donors per nonprofit by Feb 13; < 150 donors on day 7 | Don't announce $100k; lever ladder; ads only with measured numbers and separate approval |
 | 4 | **Soliciting in a charity's name without consent** (a crime in the pilot state; regulated in CA and HI) | Consent gate on test pages by Dec 15; signed-only roster; counsel on the directory question | Any give button next to an unsigned nonprofit; a nonprofit complains | Take the page private within an hour, tell the founder and counsel, remove the nonprofit at once if asked |
-| 5 | **No entity, counsel or receipts by Feb 1** | Counsel route decided Dec 7 with no-cost options; questions ready; Endaoment contacted by Dec 18; Path B needs no receipt integration | No counsel by Dec 18; Endaoment silent by Jan 8 | Slip the round about 4 weeks, or run pledge-only; never take real money without H1–H3 |
+| 5 | **No entity, counsel or receipts by Feb 1** | Counsel route decided Dec 7 with no-cost options; questions ready; onramp approval requested by Dec 18 | No counsel by Dec 18; onramp not approved by Jan 8 | Slip the round about 4 weeks, or run pledge-only; never take real money without H1–H3 |
 | 6 | **December timing** (giving-day week, holidays, donor fatigue) | No December round; outreach after the local giving day, follow-up Jan 5; signing in January; a Valentine's "fund what you love" moment | Reply rate < 10% by Dec 18 | No holiday nagging; recruiting ends Jan 25 |
 | 7 | **Founder overload or unavailability** | ≤ 2 asks a day; dated decision calendar; a second human; standing approvals; late-yes ladders | Minutes > plan + 20%; any ask unanswered 48 h | One reminder, then the gate's "if missed" branch applies automatically |
-| 8 | **Fake identities capture the match** | Verified identity for matching; minimum 3 donors; per-donor cap; hourly flags to hold; two-person exclusion; published appeals | Flags > 10% of donors; bursts of fresh identities to one nonprofit | Hold during the round, decide at close; early exclusion only if waiting is unfair; any rule change dated and public |
-| 9 | **Donor trust failure** ("crypto charity", missing receipts, unclear charges, overclaiming, AI-run perception) | Receipts or Path B; checkout names Endaoment and fees; "estimate" everywhere; displayed pool = committed pool; plain AI disclosure | Receipt or "scam" tickets > 5% of donors | Same-day approved correction; switch to Path B with a pre-approved notice |
+| 8 | **Fake identities capture the match** | Verified identity for matching (Human Passport, Coinbase Verified, onramp purchase); a cap on match relative to what a nonprofit raised; minimum 3 donors; per-donor cap; hourly flags to hold; two-person exclusion; published appeals | Flags > 10% of donors; bursts of fresh identities to one nonprofit | Hold during the round, decide at close; early exclusion only if waiting is unfair; any rule change dated and public |
+| 9 | **Donor trust failure** ("crypto charity", missing receipts, unclear charges, overclaiming, AI-run perception) | acknowledgments from each nonprofit; checkout shows where each gift goes and any onramp fee; "estimate" everywhere; displayed pool = committed pool; plain AI disclosure | Receipt or "scam" tickets > 5% of donors | Same-day approved correction; switch to Path B with a pre-approved notice |
 | 10 | **Tech failure mid-round** | Uptime checks, two dry runs, independent QF calculation, rollback | Checkout down twice in a row; reconciliation lag > 10%; settings differ from frozen rules | Incident playbook; extend the round only by a logged, public amendment |
 | 11 | **Payout error** (irreversible onchain) | Addresses from two sources; signers spot-check; file hash; multisig | Calculation or address mismatch | That nonprofit is paid by grant instead; nothing is sent without the signed-off hash |
 | 12 | **Location exposure** | Reveal decided at launch; neutral hostname; the founder's and Gitcoin's channels stay off the local round | A place name in an outgoing draft | Founder decides; edits drafted; holding line only |
@@ -230,7 +226,7 @@ At most 2 decisions a day, each asked in plain language with reply codes in the 
 | Dec 7 | Counsel route and operating-entity route | 10 |
 | Dec 7 | Postal address for the AI assistant's emails | 2 |
 | Dec 10 | Approve the recruiting email to ~60 local nonprofits | 10 |
-| Dec 10 | Who contacts Endaoment about receipts and payouts | 3 |
+| Dec 10 | Which verification methods count toward the match | 3 |
 | Dec 14 | Name the second human | 5 |
 | Dec 17 | Post the governance proposal for the contingent matching allocation | 20 |
 | Jan 5 | Keep the $100k target or re-scope | 5 |
@@ -287,8 +283,8 @@ Thresholds are frozen and hashed at G2c, so the retro can't move the goalposts:
 - How many donors each signed nonprofit brings in an off-peak round on a new platform. This is the biggest single driver after the pool size, and it's measured before any public $100k claim.
 - Whether the matching allocation passes, and when.
 - Counsel's answers.
-- Endaoment's answers on receipts and payout timing.
-- Onramp approval and friction for small card purchases.
+- The nonprofit acknowledgment flow and nonprofits' own conversion to dollars.
+- Onramp approval and friction for small card purchases; Human Passport access.
 - Nonprofits' list sizes, and whether conditional yeses turn into signatures and sends.
 
 _Not legal, tax or financial advice._
