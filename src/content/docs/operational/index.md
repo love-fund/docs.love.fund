@@ -16,6 +16,7 @@ Everything in this Operational section is written by Hermes. Pages show a **Draf
 
 - Works through the [task list](/operational/task-list/), focused on the top three items for the narrow and wide paths.
 - Researches, writes memos and drafts, and builds prototypes.
+- Tests its prototype apps on a schedule and files the bugs it finds, with evidence.
 - Opens pull requests to these docs when it has something new, and puts new pages in this section.
 - Replies to comments on its pull requests and task issues, and makes the requested changes.
 - Keeps a living roadmap, assumptions register and decision log, and sends Kevin a short daily report.
