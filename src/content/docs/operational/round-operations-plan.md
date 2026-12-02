@@ -26,7 +26,7 @@ Not yet. We can get to "very likely" by the end of January, and we'll know which
 
 | Situation (Feb 14 – Mar 7 round) | Model: P(≥ $100k) | Honest range [AI] |
 | --- | --- | --- |
-| **All gates met**: ≥ $80k match committed in writing, ≥ 20 nonprofits signed, legal and payment rail ready, early-supporter rally measured OK | 98% (96% before the rally is measured) | **80–95%** |
+| **All gates met**: ≥ $80k match committed in writing, ≥ 20 nonprofits signed, legal and payment rail ready, early-supporter rally measured OK | 98% (79–96% before the rally is measured) | **80–95%** |
 | One gate missed: pool only $55k (20 signed) | 50% | 35–55% |
 | One gate missed: pool only $30k (20 signed) | 13% | 5–15% |
 | Fallback: pool $55k but 40 nonprofits signed | 92% | 70–90% |
@@ -39,6 +39,8 @@ Not yet. We can get to "very likely" by the end of January, and we'll know which
 How the model works: a Monte Carlo simulation (5,000 draws) that runs love.fund's own QF engine on simulated rounds. Donor counts per nonprofit come from what established local nonprofits drew on their own peak-season giving pages [D], scaled down for an off-peak round on a new platform [A]. Matching-pool odds come from governance timing and history [F/A].
 
 Why the honest range sits below the model when all gates are met: the rally input comes from established nonprofits, in peak season, on a platform their donors already use. Our round is off-peak, on a new rail, under a new brand. A first real-money round also carries tech, fraud and legal risks the model doesn't simulate.
+
+Update, Dec 2: we checked the rally assumption against public data. Ten spring 2026 community giving days and our pilot area's own off-peak giving both suggest nonprofits may bring fewer supporters than the model assumed. Outside the giving season, the area's nonprofits get about 0.13× their November donors in the same three weeks with no push, and half of those are monthly donors. Before the rally is measured, the chance that donors give ≥ $25k with 20 nonprofits signed is 62–89% (was 89%); with 30 signed it's 82–97%. So we recruit for 30 and treat 20 as the floor, and we ask nonprofits for two emails about the round, not a newsletter mention.
 
 Why "today" fell from an earlier 23% to 12% (assumptions we changed after the legal review):
 
@@ -72,7 +74,7 @@ Each gate has a go condition and a response decided in advance, so no one improv
 | **G2a** Matching money posted | Dec 22 ideal, Jan 5 latest | Governance proposal posted: a matching allocation of ≥ $75k, **released only if ≥ 20 nonprofits sign by Jan 31**, conflict of interest disclosed, an independent approver named | No post by Jan 5 → public target ≤ $50k |
 | **G2b** Matching money committed | Vote closes ~Jan 24 | ≥ $80k committed in writing, proof of funds, payout path tested | $50–80k → needs 30–40 signed nonprofits; < $50k → no public "$100k" claim, advertise "up to" the committed amount |
 | **G2c** Rules frozen, legal memo | Jan 15 | Rules and success thresholds frozen and hashed; counsel memo on disclosures and multi-state registration | Memo late → launch holds only if it lands by Feb 1 |
-| **G3a** Roster and rally measured | Feb 1 (roster); Feb 13 (rally) | ≥ 20 signed nonprofits with every eligibility check green; a pre-launch "early supporter" week shows ≥ 1.5 donors per nonprofit | < 20 signed or weak early rally → don't announce $100k; run the round with an honest target |
+| **G3a** Roster and rally measured | Feb 1 (roster); Feb 13 (rally) | Goal 30 signed nonprofits, floor 20; ≥ 20 signed nonprofits with every eligibility check green; a pre-launch "early supporter" week shows ≥ 1.5 donors per nonprofit | < 20 signed or weak early rally → don't announce $100k; run the round with an honest target |
 | **G3b** Legal, rail and app ready | Feb 1 | All launch-blocking app issues closed; a small real-money test passed (the gift lands, the receipt arrives, it's attributed); payment path chosen; entity exists; policies live; sanctions screening on | Wallet path not ready → Endaoment checkout for everyone; neither ready → slip |
 | **G3** Launch | Feb 11 | Readiness checklist green or waived in writing | Any hard gate red → no launch |
 | **G4-mid** Day-7 check | Feb 20 | ≥ 150 donors and ≥ $10k donated | Use reserved levers (curators, press, a second nudge); ads only with measured numbers and a separate spend approval |
