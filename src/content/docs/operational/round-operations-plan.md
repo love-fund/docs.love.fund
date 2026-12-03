@@ -56,7 +56,7 @@ We won't buy the number with matching money alone. A $95k pool with $8k of gifts
 ## Rules this plan never breaks
 
 1. **Distribution before spend.** No spend or launch ask until distribution is backed by evidence: confirmed commitments or measured results.
-2. **love.fund never holds funds.** Donors give only from their own wallet, which they can fund by card through a licensed onramp, straight to each nonprofit's own wallet. There is no card checkout on love.fund. The match goes from the funder's own account to the same wallets. Agents never hold keys or sign transfers.
+2. **love.fund never holds funds.** Donors give from their own wallet, which they can fund by card through a licensed onramp, straight to each nonprofit's own wallet, or, for 501(c)(3)s, by card on Endaoment's own checkout (Endaoment, a nonprofit, is the charity of record for those gifts). There is no card processor in love.fund's own code. The match goes from the funder's own account to the same wallets. Agents never hold keys or sign transfers.
 3. **No consent, no listing.** No nonprofit appears next to a give, match or "unlock" button without a signed written authorization from an authorized officer. This applies to test pages now, not only at launch.
 4. **AI outreach only as a disclosed assistant.** Outreach is done by "Mira", whose signature always says she is an AI assistant, and only within a campaign the founder approved (recipients and text). Mira never says a nonprofit "is participating" before it signed.
 5. **No advertised match before it exists**: a passed governance vote or signed co-match letters, with funds earmarked.
@@ -75,7 +75,7 @@ Each gate has a go condition and a response decided in advance, so no one improv
 | **G2b** Matching money committed | Vote closes ~Jan 24 | ≥ $80k committed in writing, proof of funds, payout path tested | $50–80k → needs 30–40 signed nonprofits; < $50k → no public "$100k" claim, advertise "up to" the committed amount |
 | **G2c** Rules frozen, legal memo | Jan 15 | Rules and success thresholds frozen and hashed; counsel memo on disclosures and multi-state registration | Memo late → launch holds only if it lands by Feb 1 |
 | **G3a** Roster and rally measured | Feb 1 (roster); Feb 13 (rally) | Goal 30 signed nonprofits, floor 20; ≥ 20 signed nonprofits with every eligibility check green; a pre-launch "early supporter" week shows ≥ 1.5 donors per nonprofit | < 20 signed or weak early rally → don't announce $100k; run the round with an honest target |
-| **G3b** Legal, rail and app ready | Feb 1 | All launch-blocking app issues closed; a small real-money test passed (the gift lands in the nonprofit's own wallet, the acknowledgment arrives, it's attributed); onramp approved; every signed nonprofit's receiving wallet claimed and approved by two admins; entity exists; policies live; sanctions screening on | Not ready → slip (there is no card fallback) |
+| **G3b** Legal, rail and app ready | Feb 1 | All launch-blocking app issues closed; a small real-money test passed (the gift lands in the nonprofit's own wallet, the acknowledgment arrives, it's attributed); onramp approved; every signed nonprofit's receiving wallet claimed and approved by two admins; entity exists; policies live; sanctions screening on | Not ready → slip; if only the wallet path fails, run card gifts through Endaoment for 501(c)(3)s |
 | **G3** Launch | Feb 11 | Readiness checklist green or waived in writing | Any hard gate red → no launch |
 | **G4-mid** Day-7 check | Feb 20 | ≥ 150 donors and ≥ $10k donated | Use reserved levers (curators, press, a second nudge); ads only with measured numbers and a separate spend approval |
 | **G4** Close and pay | Close Mar 7; preliminary results Mar 11; appeals to Mar 18; final Mar 19; **match sent by Apr 6** | Two independent QF calculations agree to the cent; flagged donors reviewed by two people; payout file signed off | Payout late → public note with the new date |
@@ -110,21 +110,30 @@ Nothing ships past its gate without these. Owners: Kevin (founder), counsel, and
 | H11 | **Architecture lock**: no server-side signing over donor wallets, no love.fund-controlled payout contract, love.fund never sells stablecoins; no card processor in the app; an automated test fails the build if a server signer is configured | Money-transmission rules turn on control over funds [F] | Feb 1 |
 | H12 | **No donor benefits, tokens or "invest" language** | Charitable deduction and platform rules [F] | Launch |
 
-## Payment path: wallet-only, straight to each nonprofit
+## Payment paths: wallet, and card through Endaoment for 501(c)(3)s
 
-**Decided (December 2026):** love.fund does not custody funds. The card checkout is removed. Gifts go **peer-to-peer from the donor's wallet to each participating nonprofit's own wallet**, which only the nonprofit controls. An earlier design routed gifts through Endaoment Org contracts or an Endaoment checkout per nonprofit. That design is dropped as the default; the Org-contract option stays in the code, switched off.
+**Decided (December 2026):** love.fund does not custody funds and has no card processor in its own code. There are two
+ways to give:
 
-| | **The one path** |
-|---|---|
-| Donor flow | Tap Give → sign in with email (Apple/Google optional) → a wallet only the donor controls is created → if short, add funds by card or Apple Pay through Coinbase Onramp into that wallet → one donor-signed transaction sends USDC to each chosen nonprofit's wallet (gas covered) |
-| Nonprofit wallet | After the nonprofit signs consent, it gets a one-time link. Its authorized person signs in, and a wallet only they control is created. The address waits as **pending** until **two different admins** approve it, after confirming it by phone. Every step is logged. Any change goes back to pending with a **72-hour hold** and an alert, and gifts keep going to the old address until then. |
-| Acknowledgment | From the nonprofit, which is the recipient. The flow is still being built. |
-| Attribution | Exact (onchain). Each gift is checked on the blockchain before it's shown, and a scheduled job reconciles on-chain inflows against the records. |
-| Counting toward the match | Every gift reaches the nonprofit. Only **verified people** count toward the match. Verification means at least one method the round accepts: Human Passport, a Coinbase Verified account, a completed Coinbase Onramp purchase, or Techne sign-in. Wallets sharing a credential count as one person. |
-| Friction | Onramp identity checks and limits. Donors who already hold USDC skip that step. |
-| Match payout | Funder → the same nonprofit wallets, frozen at close |
+- **From a wallet** (any participating organization): gifts go **peer-to-peer from the donor's wallet to the nonprofit's
+  own wallet**, which only the nonprofit controls.
+- **By card** (US 501(c)(3)s only): "Give by card" opens that nonprofit's checkout **on Endaoment's site**. Endaoment, a
+  501(c)(3) donor-advised fund sponsor, takes the card payment, keeps about 1.5%, issues the donor's receipt and grants
+  the rest to the nonprofit. The nonprofit needs no setup. Organizations that aren't 501(c)(3)s take wallet gifts only.
 
-**Still open:** onramp approval; the nonprofit acknowledgment flow; how nonprofits convert USDC to dollars, which must stay out of love.fund's hands; which verification methods count in round 1. A sign-in-only method costs a faker almost nothing, so it shouldn't count on its own for real money. Counsel also needs to review admins approving recipient addresses.
+| | **Wallet path** | **Card path (Endaoment)** |
+| --- | --- | --- |
+| Donor flow | Tap "Give from your wallet" → sign in with email → a wallet only the donor controls is created → if short, add funds by card in the wallet provider's funding window (a licensed onramp sends USDC straight to that wallet) → one donor-signed transaction pays each chosen nonprofit's wallet (gas covered) | Tap "Give by card" → Endaoment's checkout for that nonprofit opens with the amount filled in (one checkout per nonprofit) → the donor pays Endaoment |
+| Nonprofit side | A one-time link after consent; the address waits as **pending** until **two different admins** approve it after a phone check; any change gets a **72-hour hold** | Nothing to set up; Endaoment grants to the nonprofit on its own schedule |
+| Acknowledgment | love.fund issues it as the nonprofit's agent | Endaoment issues it |
+| Fees | love.fund pays gas; an optional tip to love.fund (wallet gifts only) | Endaoment ~1.5% plus card processing, shown on Endaoment's checkout; no love.fund tip |
+| Attribution | Exact (onchain), reconciled by a scheduled job | Inferred: the click is logged, and a scheduled job matches it to Endaoment's public per-gift records (same nonprofit, within 96 hours, about the same amount, or the Endaoment id the donor confirms). Endaoment's checkout has no referral parameter |
+| Counting toward the match | Verified people only (a no-charge card check, a Coinbase Verified account or an onramp purchase); shared credentials count once | Counts at a reduced, configurable weight (default half), because love.fund receives no card details; same-browser and same-email gifts count as one person; the same grouping and caps apply |
+| Match payout | Funder → the nonprofit wallets frozen at close | same |
+
+**Still open:** onramp approval for real money; how nonprofits convert USDC to dollars, which must stay out of
+love.fund's hands; asking Endaoment whether exact attribution (a referral or receipt lookup) is possible; which
+verification methods count in round 1. Counsel also needs to review admins approving recipient addresses.
 
 ## Who does what
 
@@ -189,7 +198,7 @@ The blockers:
 5. There are no legal pages or disclosures.
 6. Nonprofits are listed without consent, and applications aren't verified.
 7. The round doesn't open, close or freeze by itself.
-8. Card-testing exposure. *(No longer applies: there is no card form.)*
+8. Card-testing exposure. *(No longer applies: love.fund has no card form; card gifts are made on Endaoment's checkout.)*
 9. A shared admin password with no audit log.
 10. Test data and untrue claims remain, e.g. "every gift gets matched" (a nonprofit with one supporter gets $0 under QF).
 
