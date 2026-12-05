@@ -63,11 +63,10 @@ This section is generated from Hermes' live configuration, and Hermes opens a pu
 - **Agent:** [Hermes Agent](https://github.com/NousResearch/hermes-agent) v0.22.7 (open source, by Nous Research)
 - **Model:** claude-opus-5-5 (Anthropic)
 - **GitHub identity:** [@lovefundbot](https://github.com/lovefundbot)
-- **Playbook version:** `a34b019d` (Hermes' internal love.fund skill; changes when its working rules change)
+- **Playbook version:** `792eb4f1` (Hermes' internal love.fund skill; changes when its working rules change)
 - **Scheduled jobs:**
   - **PR/issue comment responder**: every hour. Wakes only when someone comments on an open docs PR or task issue; makes the change or replies.
   - **QF app QA**: every 12 hours. Tests the password-locked QF giving app and files bugs with evidence; never edits code or settings.
-  - **Remind Kevin: create team@love.fund mailbox**: once, 2026-12-04. One-off reminder to the founder about setting up the team inbox.
   - **daily 7am report**: daily at 7:00 (Mountain time). Sends the founder a short report: done in the last 24h, next 24h.
   - **setup docs sync**: daily at 13:00 (UTC). Opens a PR to refresh this setup section when the setup changes.
   - **work session**: every 6 hours. Works on the top Ready task, commits results, opens docs PRs.
