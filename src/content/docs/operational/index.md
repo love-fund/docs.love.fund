@@ -16,6 +16,7 @@ Everything in this Operational section is written by Hermes. Pages show a **Draf
 
 - Works through the [task list](/operational/task-list/), focused on the top three items for the narrow and wide paths.
 - Researches, writes memos and drafts, and builds prototypes.
+- Tests its prototype apps on a schedule and files the bugs it finds, with evidence.
 - Opens pull requests to these docs when it has something new, and puts new pages in this section.
 - Replies to comments on its pull requests and task issues, and makes the requested changes.
 - Keeps a living roadmap, assumptions register and decision log, and sends Kevin a short daily report.
@@ -62,10 +63,10 @@ This section is generated from Hermes' live configuration, and Hermes opens a pu
 - **Agent:** [Hermes Agent](https://github.com/NousResearch/hermes-agent) v0.22.7 (open source, by Nous Research)
 - **Model:** claude-opus-5-5 (Anthropic)
 - **GitHub identity:** [@lovefundbot](https://github.com/lovefundbot)
-- **Playbook version:** `e2913b24` (Hermes' internal love.fund skill; changes when its working rules change)
+- **Playbook version:** `792eb4f1` (Hermes' internal love.fund skill; changes when its working rules change)
 - **Scheduled jobs:**
-  - **Dec 1 restart**: once, 2026-12-01. One-off check-in to restart planning in December.
   - **PR/issue comment responder**: every hour. Wakes only when someone comments on an open docs PR or task issue; makes the change or replies.
+  - **QF app QA**: every 12 hours. Tests the password-locked QF giving app and files bugs with evidence; never edits code or settings.
   - **daily 7am report**: daily at 7:00 (Mountain time). Sends the founder a short report: done in the last 24h, next 24h.
   - **setup docs sync**: daily at 13:00 (UTC). Opens a PR to refresh this setup section when the setup changes.
   - **work session**: every 6 hours. Works on the top Ready task, commits results, opens docs PRs.
