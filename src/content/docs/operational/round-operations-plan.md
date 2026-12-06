@@ -34,13 +34,15 @@ Not yet. We can get to "very likely" by the end of January, and we'll know which
 | One gate missed: rally is weak (~5–7 donors per nonprofit) | 29% | 15–30% |
 | One gate missed: legal or payment rail not ready | 0% in this window (the round slips) | 0% |
 | No gates met (small founder backstop only, ≤ 5 nonprofits) | 0% | 0–2% |
-| **Today's trajectory** (nothing committed yet) | 12% | 8–20% |
+| **Today's trajectory** (nothing committed yet) | 2–8% (corrected Dec 6; was 12%) | 1–13% |
 
 How the model works: a Monte Carlo simulation (5,000 draws) that runs love.fund's own QF engine on simulated rounds. Donor counts per nonprofit come from what established local nonprofits drew on their own peak-season giving pages [D], scaled down for an off-peak round on a new platform [A]. Matching-pool odds come from governance timing and history [F/A].
 
 Why the honest range sits below the model when all gates are met: the rally input comes from established nonprofits, in peak season, on a platform their donors already use. Our round is off-peak, on a new rail, under a new brand. A first real-money round also carries tech, fraud and legal risks the model doesn't simulate.
 
 Update, Dec 2: we checked the rally assumption against public data. Ten spring 2026 community giving days and our pilot area's own off-peak giving both suggest nonprofits may bring fewer supporters than the model assumed. Outside the giving season, the area's nonprofits get about 0.13× their November donors in the same three weeks with no push, and half of those are monthly donors. Before the rally is measured, the chance that donors give ≥ $25k with 20 nonprofits signed is 62–89% (was 89%); with 30 signed it's 82–97%. So we recruit for 30 and treat 20 as the floor, and we ask nonprofits for two emails about the round, not a newsletter mention.
+
+Update, Dec 6: two corrections to "today". (1) The model let the matching vote pay out regardless of how many nonprofits signed, but the proposal pays only at ≥ 20 signed (pro rata at 10–19, nothing below 10). (2) Under the model's own yes rate, ~60 recruiting emails produce a median of about 10 signed nonprofits, so a 2% chance of 20 (38% under the most optimistic assumption). With both corrections today's trajectory is 2–8%, not 12%. A second wave to the next ~60 nonprofits by the same ranking lifts the chance of 20 signed to 58–95% and today's trajectory to 8–13%. The ceiling (~15–18%) is set by the vote and by legal readiness, not by recruiting. The real yes rate is measured 8 days after the first send: sales cold-email benchmarks imply a much lower rate than the model, and if fewer than 6 of the first 60 say yes, cold email alone can't reach 20 and recruiting needs warm introductions.
 
 Why "today" fell from an earlier 23% to 12% (assumptions we changed after the legal review):
 
@@ -209,7 +211,7 @@ Each has a mitigation built into the plan, a trigger we watch, and a response de
 | # | Failure mode | Mitigation | Trigger | Pre-decided response |
 | --- | --- | --- | --- | --- |
 | 1 | **Matching money doesn't arrive** (proposal not posted, vote fails or is scaled down) | Allocation contingent on ≥ 20 signed nonprofits; conflict disclosed first; independent approver; post by Dec 22 | No post by Jan 5; vote not open by Jan 15 | Public target ≤ $50k; run at the committed size, "up to $X"; no one quietly covers the gap |
-| 2 | **Nonprofits say no** (< 20 sign) | ~60 asks ranked by measured pull; conditional yes first, agreement later; one follow-up only; a second wave | < 8 conditional yeses by Jan 5; < 15 signed by Jan 25 | Re-scope the target; second wave and signing to Feb 5; < 20 → "up to" the pool |
+| 2 | **Nonprofits say no** (< 20 sign) | ~60 asks ranked by measured pull plus a second wave of the next ~60 a day later (pending approval); conditional yes first, agreement later; one follow-up only | < 6 conditional yeses from the first 60 after 8 days (cold email can't reach 20: add warm introductions); < 8 by Jan 5; < 15 signed by Jan 25 | Re-scope the target; second wave and signing to Feb 5; < 20 → "up to" the pool |
 | 3 | **Signed nonprofits don't rally** | Explicit commitment (≥ 2 list emails + posts), ready-made rally kit, per-nonprofit links, "your supporters unlocked $X" updates, early-supporter week | < 1.5 early donors per nonprofit by Feb 13; < 150 donors on day 7 | Don't announce $100k; lever ladder; ads only with measured numbers and separate approval |
 | 4 | **Soliciting in a charity's name without consent** (a crime in the pilot state; regulated in CA and HI) | Consent gate on test pages by Dec 15; signed-only roster; counsel on the directory question | Any give button next to an unsigned nonprofit; a nonprofit complains | Take the page private within an hour, tell the founder and counsel, remove the nonprofit at once if asked |
 | 5 | **No entity, counsel or receipts by Feb 1** | Counsel route decided Dec 7 with no-cost options; questions ready; onramp approval requested by Dec 18 | No counsel by Dec 18; onramp not approved by Jan 8 | Slip the round about 4 weeks, or run pledge-only; never take real money without H1–H3 |
