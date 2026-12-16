@@ -5,7 +5,9 @@ import Default from '@astrojs/starlight/components/PageTitle.astro';
 import { Aside } from '@astrojs/starlight/components';
 
 const { entry } = Astro.locals.starlightRoute;
-const isDraft = entry.id.startsWith('operational/') && entry.data.approved !== true;
+// the section intro's id is just 'operational' (no slash), so match it explicitly as well
+const isOperational = entry.id === 'operational' || entry.id.startsWith('operational/');
+const isDraft = isOperational && entry.data.approved !== true;
 ---
 
 <Default />
